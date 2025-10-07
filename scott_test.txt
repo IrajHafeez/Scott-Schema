@@ -1,0 +1,8 @@
+alter session set "_ORACLE_SCRIPT"=true; 
+create user scott IDENTIFIED BY oracle account unlock;
+grant create role to scott;
+
+grant create session to scott;
+grant create table  to scott;
+ALTER USER scott quota unlimited on USERS;
+commit;
